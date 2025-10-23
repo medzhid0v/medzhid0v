@@ -1,16 +1,26 @@
-## Hi there 👋
+<h1 align="center">🐉 medzhid0v / backend developer </h1>
 
-<!--
-**medzhid0v/medzhid0v** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+###
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,go,docker,nginx,postgres,mysql" height="40" />
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+###
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,linux" height="40" />
+</div>
+
+
+###
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="40" />
+  <img src="https://skillicons.dev/icons?i=vscode" height="40" />
+</div>
+
+
+###
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=obsidian" height="40" />
+</div>
